@@ -1,6 +1,6 @@
 // components/Calculator.jsx
 import React, { useState } from 'react';
-import './Calculator.css';
+import './calculator.css';
 
 const Calculator = () => {
   const [display, setDisplay] = useState('0');
