@@ -1,6 +1,6 @@
 // App.js
 import React from 'react';
-import calculator from './components/calculator';
+import Calculator from './components/calculator';
 import './App.css';
 
 function App() {
